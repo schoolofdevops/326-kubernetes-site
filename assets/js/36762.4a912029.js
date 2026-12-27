@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcoursesmith_site=self.webpackChunkcoursesmith_site||[]).push([["36762"],{37089(e,s,c){c.d(s,{createArchitectureServices:()=>t.S});var t=c(45796);c(4954)}}]);
